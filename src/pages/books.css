@@ -1,0 +1,211 @@
+
+.categories {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+
+.categories button {
+  padding: 8px 16px;
+  background-color: #f0f0f0;
+  border: 2px solid #535151;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize; 
+}
+
+
+.categories button:hover {
+  background-color: #8fd8f7;
+  border-color: #6195f7;
+  color: white;
+}
+
+
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #54bcf5;
+}
+
+.search-box button {
+  padding: 12px 24px;
+  background-color: #53b5fb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #98e7f9;
+}
+
+.reading-status {
+  margin: 10px 0;
+}
+
+.reading-status select {
+  width: 60%;
+  padding: 5px;
+  border: 2px solid #605d5d;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+  
+  cursor: pointer;
+}
+
+.reading-list {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reading-list h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.status-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.status-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+
+.status-buttons button:hover:not(.active) {
+  background: #f5f5f5;
+}
+
+.voice-btn {
+  padding: 10px 20px;
+  background-color: #81e1f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.voice-btn:hover {
+  background-color: #63bff4;
+  transform: translateY(-2px);
+}
+
+.voice-btn.listening {
+  background-color: #7ad4f6;
+  animation: pulse 1.5s infinite;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  background-color:  #abe3f4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+.export-buttons button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.export-buttons button:first-child {
+  background-color: #a7d1f4;
+  color: rgb(72, 120, 251);
+}
+
+.export-buttons button:first-child:hover {
+   background-color: #a7d1f4;
+  transform: translateY(-2px);
+}
+
+
+.export-buttons button:last-child {
+  background-color: #a7d1f4;
+  color: rgb(72, 120, 251);
+}
+
+.export-buttons button:last-child:hover {
+  background-color: #84b6e4;
+  transform: translateY(-2px);
+}
+
+
+.export-buttons button:active {
+  transform: translateY(0);
+}
